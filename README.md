@@ -1,13 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:155E75,100:166534&height=190&section=header&text=Joana%20Silva&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Desenvolvimento%20%7C%20Tecnologia%20%7C%20Criatividade&descAlignY=58&descSize=17" alt="Joana Silva — Desenvolvimento, Tecnologia e Criatividade" width="100%"/>
-
-<img src="https://github.com/euajoanasilva.png?size=400" alt="Joana Silva mexendo no computador" width="240"/>
-
-<br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:155E75,100:166534&height=190&section=header&text=Joana%20Silva&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Development%20%7C%20Technology%20%7C%20Creativity&descAlignY=58&descSize=17" alt="Joana Silva — Development, Technology and Creativity" width="100%"/>
 
 <a href="https://github.com/euajoanasilva">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=4ADE80&center=true&vCenter=true&width=760&lines=Desenvolvedora+de+Jo%C3%A3o+Pessoa%2C+PB;Python+%7C+HTML+%7C+CSS+%7C+JavaScript;Criando+interfaces+e+solu%C3%A7%C3%B5es+para+a+web;Sempre+aprendendo+e+evoluindo+na+tecnologia" alt="Desenvolvedora de João Pessoa, PB — Python, HTML, CSS e JavaScript"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=4ADE80&center=true&vCenter=true&width=760&lines=Developer+from+Jo%C3%A3o+Pessoa%2C+Brazil;Python+%7C+HTML+%7C+CSS+%7C+JavaScript;Building+interfaces+and+solutions+for+the+web;Always+learning+and+growing+in+technology" alt="Developer from João Pessoa, Brazil — Python, HTML, CSS and JavaScript"/>
 </a>
 
 <br/>
@@ -19,43 +15,43 @@
   <img src="https://img.shields.io/badge/Linktree-euajoanasilva-43E660?style=for-the-badge&logo=linktree&logoColor=black" alt="Linktree euajoanasilva"/>
 </a>
 <a href="https://github.com/euajoanasilva?tab=followers" target="_blank">
-  <img src="https://img.shields.io/github/followers/euajoanasilva?label=Seguidores&style=for-the-badge&color=155E75&logo=github" alt="Seguidores no GitHub"/>
+  <img src="https://img.shields.io/github/followers/euajoanasilva?label=Followers&style=for-the-badge&color=155E75&logo=github" alt="GitHub followers"/>
 </a>
 
 <br/><br/>
 
-**[Sobre mim](#sobre)** &nbsp;•&nbsp; **[Linguagens](#linguagens)** &nbsp;•&nbsp; **[Ferramentas](#ferramentas)** &nbsp;•&nbsp; **[Estatísticas](#estatisticas)** &nbsp;•&nbsp; **[Redes sociais](#redes-sociais)**
+**[About me](#about)** &nbsp;•&nbsp; **[Languages](#languages)** &nbsp;•&nbsp; **[Tools](#tools)** &nbsp;•&nbsp; **[GitHub stats](#stats)** &nbsp;•&nbsp; **[Social links](#social-links)**
 
 </div>
 
 ---
 
-<a id="sobre"></a>
+<a id="about"></a>
 
-## 👋 Olá, eu sou a Joana!
+## 👋 Hi, I'm Joana!
 
-Sou desenvolvedora de **João Pessoa, PB 🇧🇷** e gosto de transformar ideias em soluções digitais bem organizadas, bonitas e fáceis de usar. Meu foco é unir **código, interface e experiência do usuário**, cuidando de cada detalhe — do layout ao funcionamento.
+I'm a developer from **João Pessoa, PB, Brazil 🇧🇷**, and I love turning ideas into digital solutions that are well organized, beautiful and easy to use. My focus is bringing together **code, interface and user experience**, taking care of every detail — from layout to how everything works.
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-### 🎯 Meu foco
+### 🎯 What I focus on
 
-- 💻 Desenvolvimento para a **web**
-- 🎨 Interfaces **responsivas** e bem acabadas
-- 🐍 Automação e soluções com **Python**
-- 🧩 Organização, documentação e qualidade
+- 💻 **Web** development
+- 🎨 **Responsive**, polished interfaces
+- 🐍 Automation and solutions with **Python**
+- 🧩 Organization, documentation and quality
 
     </td>
     <td width="50%" valign="top">
 
-### 🌱 Em evolução
+### 🌱 Currently growing in
 
-- 📚 Aprofundando boas práticas de programação
-- ⚙️ Automação e ferramentas de desenvolvimento
-- 🎨 Refinando **UI/UX** e design de interfaces
-- 🤝 Aberta a **colaborar** e aprender com a comunidade
+- 📚 Programming best practices
+- ⚙️ Automation and development tools
+- 🎨 **UI/UX** and interface design
+- 🤝 Open to **collaborating** and learning with the community
 
     </td>
   </tr>
@@ -63,14 +59,14 @@ Sou desenvolvedora de **João Pessoa, PB 🇧🇷** e gosto de transformar ideia
 
 ---
 
-<a id="linguagens"></a>
+<a id="languages"></a>
 
-## 💬 Minhas linguagens
+## 💬 My languages
 
 <div align="center">
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,html,css,js&perline=4" alt="Python, HTML, CSS e JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js&perline=4" alt="Python, HTML, CSS and JavaScript"/>
 </a>
 
 </div>
@@ -79,43 +75,43 @@ Sou desenvolvedora de **João Pessoa, PB 🇧🇷** e gosto de transformar ideia
 
 <table>
   <tr>
-    <th align="left">Linguagem</th>
-    <th align="left">Uso no dia a dia</th>
+    <th align="left">Language</th>
+    <th align="left">How I use it</th>
   </tr>
   <tr>
     <td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/></td>
-    <td>Automação, scripts, lógica de programas e soluções em geral</td>
+    <td>Automation, scripts, program logic and general solutions</td>
   </tr>
   <tr>
     <td><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/></td>
-    <td>Estrutura e conteúdo das páginas web</td>
+    <td>Structure and content of web pages</td>
   </tr>
   <tr>
     <td><img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/></td>
-    <td>Layout, visual e responsividade para celular, tablet e computador</td>
+    <td>Layout, styling and responsiveness for phones, tablets and computers</td>
   </tr>
   <tr>
     <td><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/></td>
-    <td>Interatividade e comportamento das páginas</td>
+    <td>Interactivity and page behavior</td>
   </tr>
 </table>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=euajoanasilva&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas nos meus repositórios" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=euajoanasilva&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Most used languages in my repositories" height="165"/>
 
 </div>
 
 ---
 
-<a id="ferramentas"></a>
+<a id="tools"></a>
 
-## 🛠️ Ferramentas
+## 🛠️ Tools
 
 <div align="center">
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" alt="Git, GitHub e VS Code"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" alt="Git, GitHub and VS Code"/>
 </a>
 
 <br/><br/>
@@ -129,44 +125,44 @@ Sou desenvolvedora de **João Pessoa, PB 🇧🇷** e gosto de transformar ideia
 
 ---
 
-<a id="estatisticas"></a>
+<a id="stats"></a>
 
-## 📊 Estatísticas do GitHub
+## 📊 GitHub stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=euajoanasilva&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub da Joana" height="165"/>
-<img src="https://streak-stats.demolab.com?user=euajoanasilva&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=euajoanasilva&show_icons=true&theme=tokyonight&hide_border=true" alt="Joana's GitHub stats" height="165"/>
+<img src="https://streak-stats.demolab.com?user=euajoanasilva&theme=tokyonight&hide_border=true" alt="Contribution streak" height="165"/>
 
 <br/><br/>
 
-<img src="https://ghchart.rshah.org/2ea043/euajoanasilva" alt="Gráfico de contribuições da Joana no GitHub" width="100%"/>
+<img src="https://ghchart.rshah.org/2ea043/euajoanasilva" alt="Joana's GitHub contribution chart" width="100%"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=euajoanasilva&label=Visitas+ao+perfil&color=155E75&style=flat-square" alt="Visitas ao perfil"/>
+<img src="https://komarev.com/ghpvc/?username=euajoanasilva&label=Profile+views&color=155E75&style=flat-square" alt="Profile views"/>
 
 </div>
 
 ---
 
 <details>
-<summary><b>💡 Além do código — clique para conhecer</b></summary>
+<summary><b>💡 Beyond the code — click to know more</b></summary>
 
 <br/>
 
-- 🎌 Fã de **anime**
-- ⚽ Torcedora do **Corinthians** — vai, Corinthians! 🖤🤍
-- 📸 **Modelo nas horas vagas**
-- ✈️ Adoro viajar e treinar — academia faz parte da rotina
+- 🎌 **Anime** fan
+- ⚽ **Corinthians** supporter — go, Corinthians! 🖤🤍
+- 📸 **Model** in my spare time
+- ✈️ I love traveling and working out — the gym is part of my routine
 
 </details>
 
 ---
 
-<a id="redes-sociais"></a>
+<a id="social-links"></a>
 
-## 📫 Minhas redes sociais
+## 📫 My social links
 
 <div align="center">
 
@@ -174,7 +170,7 @@ Sou desenvolvedora de **João Pessoa, PB 🇧🇷** e gosto de transformar ideia
   <img src="https://img.shields.io/badge/Instagram-%40euajoanasilva-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @euajoanasilva"/>
 </a>
 <a href="https://linktr.ee/euajoanasilva" target="_blank">
-  <img src="https://img.shields.io/badge/Todos%20os%20meus%20links-Linktree-43E660?style=for-the-badge&logo=linktree&logoColor=black" alt="Todos os meus links no Linktree"/>
+  <img src="https://img.shields.io/badge/All%20my%20links-Linktree-43E660?style=for-the-badge&logo=linktree&logoColor=black" alt="All my links on Linktree"/>
 </a>
 <a href="https://github.com/euajoanasilva" target="_blank">
   <img src="https://img.shields.io/badge/GitHub-%40euajoanasilva-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub @euajoanasilva"/>
@@ -182,7 +178,7 @@ Sou desenvolvedora de **João Pessoa, PB 🇧🇷** e gosto de transformar ideia
 
 <br/><br/>
 
-<i>“Tecnologia boa é aquela que resolve, encanta e cabe na tela de todo mundo.”</i> 💻✨
+<i>“Good technology solves problems, delights people and fits every screen.”</i> 💻✨
 
 </div>
 
