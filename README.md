@@ -147,7 +147,7 @@ Site completo do projeto, com apresentação, **atualizações de versão, demon
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=euajoanasilva&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub da Joana" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=euajoanasilva&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub da Joana" height="165"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=euajoanasilva&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" height="165"/>
 
 <br/><br/>
@@ -156,7 +156,7 @@ Site completo do projeto, com apresentação, **atualizações de versão, demon
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=euajoanasilva&theme=tokyo-night&hide_border=true&area=true&custom_title=Atividade%20de%20contribui%C3%A7%C3%B5es" alt="Gráfico de atividade de contribuições" width="100%"/>
+<img src="https://ghchart.rshah.org/2ea043/euajoanasilva" alt="Gráfico de contribuições da Joana no GitHub" width="100%"/>
 
 <br/>
 
